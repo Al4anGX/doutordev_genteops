@@ -8,6 +8,9 @@ node_modules/
 # Local lock/artifacts not needed in this repo
 .opencode/package-lock.json
 
+# Keep local project implementations out of this repo
+projects/
+
 # Env / secrets
 .env
 .env.*
